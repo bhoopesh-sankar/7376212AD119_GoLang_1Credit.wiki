@@ -82,6 +82,10 @@ ENTRYPOINT ["/hello_go_http"]
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/7c200f5f-b6bb-422f-b54c-0945e3b4ee87)
 
+--The added image
+
+![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/1108f1c9-25b3-4cac-9daf-3774f7c3ce1f)
+
 --Then push the multistage image in the docker hub using the command
 ```
 docker push bhoopeshsankar/7376212ad119_multistage
