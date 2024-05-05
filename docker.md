@@ -1,6 +1,6 @@
-##creating docker image
+# creating docker image
 
--- To ckeck whether the docker is installed or not use the command
+### -- To ckeck whether the docker is installed or not use the command
 ```
 docker --version
 ```
