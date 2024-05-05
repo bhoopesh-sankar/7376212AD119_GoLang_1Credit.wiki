@@ -6,19 +6,19 @@ docker --version
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/337f45c5-8684-4df6-ac1f-963210fa7b81)
 
--- then get the docker images using the command
+### -- then get the docker images using the command
 ```
 docker images
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/4a254ff5-2df3-47ab-b310-3232ca0008f4)
 
--- to get the docker container using the command 
+### -- to get the docker container using the command 
 ```
 docker ps
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/7cb9d028-0e52-4086-ae1b-ddf6f4c692e8)
 
---Then create the Dockerfile and add the following code 
+### --Then create the Dockerfile and add the following code 
 ```
 # Create build stage based on buster image
 FROM golang:1.16-buster AS builder
@@ -44,17 +44,17 @@ EXPOSE 8080
 ENTRYPOINT ["/hello_go_http"]
 ```
 
---Then build the docker file using the command
+### --Then build the docker file using the command
 ```
 docker build . -t username/imagename
 ```
---Then the image is added , to verify that use the command 
+### --Then the image is added , to verify that use the command 
 ```
 docker images
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/aaf81b48-9ff7-483b-a9aa-8ffe554573ef)
 
---Then do multistage build in new docker file using the following codes
+### --Then do multistage build in new docker file using the following codes
 ```
 FROM golang:1.16-buster AS builder
 
@@ -82,18 +82,18 @@ ENTRYPOINT ["/hello_go_http"]
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/7c200f5f-b6bb-422f-b54c-0945e3b4ee87)
 
---The added image
+### --The added image
 
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/1108f1c9-25b3-4cac-9daf-3774f7c3ce1f)
 
---Then push the multistage image in the docker hub using the command
+### --Then push the multistage image in the docker hub using the command
 ```
 docker push bhoopeshsankar/7376212ad119_multistage
 ```
 
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/b1e656db-79c7-4d44-a607-181a6b2ea717)
 
---The image in the docker hub
+### --The image in the docker hub
 
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/729159af-6c12-45c9-a887-7cbe4ab13659)
 
