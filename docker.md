@@ -55,5 +55,3 @@ docker images
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/aaf81b48-9ff7-483b-a9aa-8ffe554573ef)
 
 
-##open the docker desktop
-![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/280e8f7c-e5ce-4ad9-a35b-bfc4057c2bbf)
