@@ -54,7 +54,42 @@ docker images
 ```
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/aaf81b48-9ff7-483b-a9aa-8ffe554573ef)
 
+--Then do multistage build in new docker file using the following codes
+```
+FROM golang:1.16-buster AS builder
+
+WORKDIR /app
+
+COPY go.* ./
+
+RUN go mod download
+
+COPY *.go ./
+
+RUN go build -o /hello_go_http
+# Create a new release build stage
+FROM gcr.io/distroless/base-debian10
+
+# Set the working directory to the root directory path
+WORKDIR /
+
+# Copy over the binary built from the previous stage
+COPY --from=builder /hello_go_http /hello_go_http
+
+EXPOSE 8080
+
+ENTRYPOINT ["/hello_go_http"]
+```
+![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/7c200f5f-b6bb-422f-b54c-0945e3b4ee87)
+
+--Then push the multistage image in the docker hub using the command
+```
+docker push bhoopeshsankar/7376212ad119_multistage
+```
 
 ![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/b1e656db-79c7-4d44-a607-181a6b2ea717)
 
+--The image in the docker hub
+
+![image](https://github.com/bhoopesh-sankar/7376212AD119_GoLang_1Credit/assets/105773196/729159af-6c12-45c9-a887-7cbe4ab13659)
 
