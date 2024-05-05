@@ -1,5 +1,5 @@
 
-##To check the endpoint, whether it is properly working or not
+# To check the endpoint, whether it is properly working or not
 
 --Here we have created the end point - '/regnumber' and it returns the registration number
  
